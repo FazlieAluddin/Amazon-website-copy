@@ -58,7 +58,7 @@
         </div>
 
         <div class="product-quantity-container">
-            <select>
+            <select class="data-quantity-selector">
                 <option selected value="1">1</option>
                 <option value="2">2</option>
                 <option value="3">3</option>
@@ -79,7 +79,9 @@
             Added
         </div>
 
-        <button class="add-to-cart-button button-primary">
+        <button class="add-to-cart-button button-primary js-add-to-cart"
+            data-product-id ="${product.id}"
+            data-product-name ="${product.name}">
             Add to Cart
         </button>
 
@@ -89,8 +91,64 @@
     `
 }).join("");
 
+
 let product_container = document.querySelector(".products-grid");
 
  product_container.innerHTML = html2;
+
+
+
+
+ 
+ document.querySelectorAll(".js-add-to-cart").forEach(button => {
+    button.addEventListener("click", () => {
+        let productID = button.dataset.productId;
+        let productName = button.dataset.productName;
+
+        let found = false;
+        let quantitytotal = 0;
+        let productContainer = button.closest(".product-container");
+        let quantityselector = Number(productContainer.querySelector(".data-quantity-selector").value);
+
+
+        // hi im the other one!
+        cart.forEach((item) => {
+            if (productID === item.id) {
+                item.quantity += Number(quantityselector);
+                found = true;
+                
+            }
+            
+        });
+
+        /* //same shit like the other one
+        for (let i = 0 ; i < cart.length ; i++){
+            if (cart[i].name === productName) {
+                found = true;
+                cart[i].quantity += Number(quantityselector) ;
+                break;
+            }
+        }
+        */
+
+        if (!found) {
+            cart.push({
+                id : productID ,
+                name : productName ,
+                quantity : quantityselector 
+            })
+        }
+
+        for (let i = 0 ; i < cart.length ; i++) {
+            quantitytotal += cart[i].quantity ;
+            
+        }
+
+        console.log(cart);
+        console.log(quantitytotal);
+
+        document.querySelector(".cart-quantity").innerHTML = quantitytotal;
+    })
+ })
 
 
