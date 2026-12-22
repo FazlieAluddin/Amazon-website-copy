@@ -1,3 +1,9 @@
+/* Added dark background and changed default black page text to white */
+body {
+  background-color: rgb(28, 28, 28);
+  color: white;
+}
+
 .main {
   max-width: 850px;
   margin-top: 90px;
@@ -13,6 +19,7 @@
   margin-right: auto;
 }
 
+/* Inherits white text from body (previously default black) */
 .page-title {
   font-weight: 700;
   font-size: 26px;
@@ -26,8 +33,10 @@
 }
 
 .order-header {
-  background-color: rgb(240, 242, 242);
-  border: 1px solid rgb(213, 217, 217);
+  background-color: rgb(255, 204, 0);
+  border: 1px solid rgb(255, 204, 0);
+  /* Kept text dark here because the header background is still light gray */
+  color: rgb(33, 33, 33);
 
   display: flex;
   align-items: center;
@@ -87,7 +96,7 @@
 
 .order-details-grid {
   padding: 40px 25px;
-  border: 1px solid rgb(213, 217, 217);
+  border: 1px solid rgb(255, 204, 0);
   border-top: none;
   border-bottom-left-radius: 8px;
   border-bottom-right-radius: 8px;
@@ -122,20 +131,24 @@
   max-height: 110px;
 }
 
+/* Inherits white text from body (previously default black) */
 .product-name {
   font-weight: 700;
   margin-bottom: 5px;
 }
 
+/* Inherits white text from body (previously default black) */
 .product-delivery-date {
   margin-bottom: 3px;
 }
 
+/* Inherits white text from body (previously default black) */
 .product-quantity {
   margin-bottom: 8px;
 }
 
 .buy-again-button {
+  background-color :rgb(255, 204, 0);
   font-size: 15px;
   width: 140px;
   height: 36px;
@@ -156,6 +169,7 @@
 }
 
 .track-package-button {
+  background-color :rgb(255, 204, 0);
   width: 100%;
   font-size: 15px;
   padding: 8px;

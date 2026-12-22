@@ -1,3 +1,9 @@
+/* Added dark background and changed default black page text to white */
+body {
+  background-color: rgb(28, 28, 28);
+  color: white;
+}
+
 .main {
   max-width: 850px;
   margin-top: 90px;
@@ -18,12 +24,14 @@
   margin-bottom: 30px;
 }
 
+/* Inherits white text from body (previously default black) */
 .delivery-date {
   font-size: 25px;
   font-weight: 700;
   margin-bottom: 10px;
 }
 
+/* Inherits white text from body (previously default black) */
 .product-info {
   margin-bottom: 3px;
 }
@@ -35,6 +43,7 @@
   margin-bottom: 50px;
 }
 
+/* Inherits white text from body for inactive progress labels (previously default black) */
 .progress-labels-container {
   display: flex;
   justify-content: space-between;
@@ -43,8 +52,9 @@
   margin-bottom: 15px;
 }
 
+/* Keeps the active progress label green, overriding the white text on body */
 .current-status {
-  color: rgb(6, 125, 98);
+  color: rgb(255, 204, 0);
 }
 
 @media (max-width: 575px) {
@@ -75,7 +85,8 @@
 
 .progress-bar {
   height: 100%;
-  background-color: green;
+  /* Changed progress bar fill from green to yellow */
+  background-color: rgb(255, 204, 0);
   border-radius: 50px;
   width: 50%;
 }
