@@ -4,7 +4,9 @@ A frontend e-commerce website inspired by Amazon, built using HTML, CSS, and van
 
 ## Live Demo
 
-[View Live Website](https://fazliealuddin.github.io/Amazon-website-copy/)
+<a href="https://fazliealuddin.github.io/Amazon-website-copy/" target="_blank" rel="noopener noreferrer">
+View Live Demo
+</a>
 
 ## Features
 
