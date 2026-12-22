@@ -2,6 +2,10 @@
 
 A frontend e-commerce website inspired by Amazon, built using HTML, CSS, and vanilla JavaScript.
 
+## Live Demo
+
+[View Live Website](https://fazliealuddin.github.io/Amazon-website-copy/)
+
 ## Features
 
 - Dynamic product rendering using JavaScript.
@@ -61,10 +65,4 @@ A frontend e-commerce website inspired by Amazon, built using HTML, CSS, and van
 - Managing data using arrays and objects.
 - Dynamically generating HTML elements.
 - Using Git and GitHub for version control.
-
-## How to Run
-
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Run `amazon.html` using Live Server.
 
