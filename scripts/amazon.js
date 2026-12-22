@@ -1,36 +1,8 @@
-/* products = [
-    {
-    image : "images/products/athletic-cotton-socks-6-pairs.jpg",
-    name : "Black and Gray Athletic Cotton Socks - 6 Pairs",
-    price : 1099,
-    rating : {
-        stars : 4.5,
-        numbers : 87,
-    }
-    },
-
-    {
-    image : "images/products/intermediate-composite-basketball.jpg",
-    name : "Intermediate Size Basketball",
-    price : 2095,
-    rating : {
-        stars : 4.0,
-        numbers : 127,
-    }
-    },
-
-     {
-    image : "images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg",
-    name : "Adults Plain Cotton T-Shirt - 2 Pack",
-    price : 799,
-    rating : {
-        stars : 4.5,
-        numbers : 56,
-    }
-    },
-] */
+import { iftheitemwarethesame,showingtotalquantity,addedbuttonappear} from "../data/cart.js";
+import {products} from "../data/products.js"
 
  const html2 = products.map((product) => {
+
     return `
     <div class = "product-container">
 
@@ -102,52 +74,12 @@ let product_container = document.querySelector(".products-grid");
  
  document.querySelectorAll(".js-add-to-cart").forEach(button => {
     button.addEventListener("click", () => {
-        let productID = button.dataset.productId;
-        let productName = button.dataset.productName;
-
-        let found = false;
-        let quantitytotal = 0;
         let productContainer = button.closest(".product-container");
-        let quantityselector = Number(productContainer.querySelector(".data-quantity-selector").value);
-
-
-        // hi im the other one!
-        cart.forEach((item) => {
-            if (productID === item.id) {
-                item.quantity += Number(quantityselector);
-                found = true;
-                
-            }
-            
-        });
-
-        /* //same shit like the other one
-        for (let i = 0 ; i < cart.length ; i++){
-            if (cart[i].name === productName) {
-                found = true;
-                cart[i].quantity += Number(quantityselector) ;
-                break;
-            }
-        }
-        */
-
-        if (!found) {
-            cart.push({
-                id : productID ,
-                name : productName ,
-                quantity : quantityselector 
-            })
-        }
-
-        for (let i = 0 ; i < cart.length ; i++) {
-            quantitytotal += cart[i].quantity ;
-            
-        }
-
-        console.log(cart);
-        console.log(quantitytotal);
-
-        document.querySelector(".cart-quantity").innerHTML = quantitytotal;
+        
+       iftheitemwarethesame(button,productContainer);
+       showingtotalquantity();
+       addedbuttonappear(productContainer);
+ 
     })
  })
 

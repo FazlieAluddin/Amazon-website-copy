@@ -1,4 +1,4 @@
-const products = [
+export const products = [
   {
     id: "e43638ce-6aa0-4b85-b27f-e1d07eb678c6",
     image: "images/products/athletic-cotton-socks-6-pairs.jpg",
@@ -655,6 +655,36 @@ const products = [
       "hoodies",
       "apparel",
       "mens"
+    ]
+  },
+  {
+    id: "id1",
+    image: "images/products/backpack.jpg",
+    name: "Miltiary-Approved Camping Backpack - Black",
+    rating: {
+      stars: 4.0,
+      count: 2583
+    },
+    priceCents: 2500,
+    keywords: [
+      "bag",
+      "beg",
+      "schoolbag",
+      "campingbag"
+    ]
+  },
+  {
+    id: "id2",
+    image: "images/products/umbrella.jpg",
+    name: "Elegant Modern Umbrella - Black",
+    rating: {
+      stars: 4.0,
+      count: 4390
+    },
+    priceCents: 5600,
+    keywords: [
+      "umbrella",
+      "payung"
     ]
   }
 ];
